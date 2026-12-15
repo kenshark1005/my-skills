@@ -8,7 +8,7 @@
 
 当前 skills：
 
-- `ai-learning-workflow`：AI 学习/编程任务的规划、AI-first 实施、验收、闭卷复现、面试表达与每周复盘。
+- `ai-learning-workflow`：AI 学习/编程任务的规划、AI-first 实施、验收、闭卷复现、面试表达与每周复盘。用法见 `skills/ai-learning-workflow/USAGE.md`。
 - `reframe`：为正在构建的东西寻找更准确的专家词汇。
 - `in-your-own-words`：用自己的话复述用户目标。
 - `bro`：把最后一条消息说得更简单。

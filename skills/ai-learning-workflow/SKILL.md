@@ -5,7 +5,7 @@ description: "用于 AI 学习/编程任务的规划、AI-first 实施、AI 生�
 
 # AI Learning Workflow
 
-> Version 0.1.0 — see [CHANGELOG.md](CHANGELOG.md). 本 skill 只固化“学习与交付方法”，不固化某个项目的周计划、路径和题目。
+> Version 0.1.1 — see [CHANGELOG.md](CHANGELOG.md). 人类使用攻略见 [USAGE.md](USAGE.md)。本 skill 只固化“学习与交付方法”，不固化某个项目的周计划、路径和题目。
 
 ## 何时使用 / 何时不用
 
