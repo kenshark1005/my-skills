@@ -1,5 +1,0 @@
-interface:
-  display_name: "吉客云表格规范"
-  short_description: "检查吉客云表格布局、列宽、对齐、排序、多选、链接、过滤与导出规范"
-  default_prompt: "Use $jk-grid-table-spec to review this table implementation against JackYun grid rules."
-

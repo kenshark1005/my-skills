@@ -1,4 +1,0 @@
-interface:
-  display_name: "吉客云 mini.open 弹窗规范"
-  short_description: "检查 mini.open 内嵌样式、内容布局、表格定位与按钮栏"
-  default_prompt: "Use $jk-mini-open-popup to review this mini.open popup implementation."

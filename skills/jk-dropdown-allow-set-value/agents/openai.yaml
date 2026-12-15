@@ -1,5 +1,0 @@
-interface:
-  display_name: "吉客云下拉输入值规则"
-  short_description: "检查 allowInput、allowSetValue 与 valueFromSelect 的正确组合"
-  default_prompt: "Use $jk-dropdown-allow-set-value to verify this editable dropdown configuration."
-

@@ -1,4 +1,0 @@
-interface:
-  display_name: "吉客云 JKWindow 弹窗规范"
-  short_description: "检查 JKWindow 内嵌样式、bodyStyle、按钮栏与业务 ID"
-  default_prompt: "Use $jk-window-popup to review this JKWindow implementation."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "吉客云静态 CSS 优先"
-  short_description: "修复或审查样式时优先静态 CSS 或 class，禁止用 JS 直接改 element.style 打补丁"
-  default_prompt: "Use $jk-static-css-first when fixing or reviewing page styles."

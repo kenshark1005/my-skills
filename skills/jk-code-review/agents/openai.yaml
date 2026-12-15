@@ -1,4 +1,0 @@
-interface:
-  display_name: "吉客云综合代码审查"
-  short_description: "审查增量代码的逻辑、健壮性、性能、内存、安全、兼容性与项目规范"
-  default_prompt: "Use $jk-code-review to review the current diff and report only evidence-backed findings."

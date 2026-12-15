@@ -1,4 +1,0 @@
-interface:
-  display_name: "按姓氏取中文名"
-  short_description: "只给一个姓，精选好读、有辨识度的中文全名，并解释首选理由"
-  default_prompt: "用 $name-by-surname 给姓陆的孩子取名。"

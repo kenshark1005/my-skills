@@ -1,5 +1,0 @@
-interface:
-  display_name: "吉客云表单与筛选规范"
-  short_description: "按需检查吉客云数据录入、实时校验、下拉选择、筛选条件与搜索交互规范"
-  default_prompt: "Use $jk-form-search-spec to review this form or search experience against JackYun UI rules."
-

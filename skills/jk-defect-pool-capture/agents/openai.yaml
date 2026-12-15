@@ -1,4 +1,0 @@
-interface:
-  display_name: "吉客云需求、缺陷与文档来源捕获"
-  short_description: "通过 Active Profile 的 MCP Provider 捕获精确编号来源或文档短链"
-  default_prompt: "Use $jk-defect-pool-capture to capture an exact JackYun requirement, defect, or short-link document through the Active Profile provider."
