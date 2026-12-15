@@ -1,0 +1,5 @@
+interface:
+  display_name: "吉客云页面布局规范"
+  short_description: "按需检查吉客云页面布局、屏幕适配、菜单顺序、操作位置与帮助入口规范"
+  default_prompt: "Use $jk-page-layout-spec to review this page layout against JackYun UI rules."
+

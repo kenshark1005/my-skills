@@ -1,0 +1,4 @@
+interface:
+  display_name: "吉客云操作与反馈规范"
+  short_description: "按需检查吉客云按钮状态、风险确认、结果提示、等待状态、光标与键盘交互规范"
+  default_prompt: "Use $jk-action-feedback-spec to review this action and feedback flow against JackYun UI rules."

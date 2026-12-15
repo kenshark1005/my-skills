@@ -1,0 +1,4 @@
+interface:
+  display_name: "JKWindow Flex 表单布局"
+  short_description: "JKWindow 双列表单的内嵌样式、Flex 改造与静态验收"
+  default_prompt: "使用 $jk-window-flex-form-layout 创建或规范化 JKWindow 双列表单布局。"

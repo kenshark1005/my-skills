@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求翻译官"
+  short_description: "将模糊需求转为可验证、可执行且符合项目规范的需求说明"
+  default_prompt: "使用 $requirement-translator 将以下模糊需求整理为符合吉客云项目规范、可验证且不臆造事实的 MEU。"
