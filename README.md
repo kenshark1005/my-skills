@@ -6,9 +6,30 @@
 
 - `skills/<name>/SKILL.md`：每个 skill 一个目录，含 `SKILL.md` 及可选 references/agents 等资源。
 
-## 使用
+## 安装
 
-### 本机全局使用（已配置）
+### 通过 npx skills 安装（推荐）
+
+```bash
+# 查看仓库内可安装的 skill
+npx skills add kenshark1005/my-skills --list
+
+# 项目级：装到当前项目的 .agents/skills/，并生成 skills-lock.json
+npx skills add kenshark1005/my-skills --skill "*" -y
+
+# 用户级：装到 ~/.agents/skills/，全局可用
+npx skills add kenshark1005/my-skills --skill "*" -g -y
+
+# 只装单个 skill
+npx skills add kenshark1005/my-skills --skill reframe -y
+
+# 更新已安装的 skill
+npx skills update
+```
+
+> 若克隆 GitHub 时遇到 `schannel: failed to receive handshake`，重试即可。
+
+### 本机全局使用（Junction 方式）
 
 本机 `C:\Users\differ\.agents\skills\` 下已为每个 skill 建立 Junction，指向本仓库 `skills\`，改仓库内容即生效。
 
@@ -21,9 +42,11 @@ Get-ChildItem 'D:\Project\my-skills\skills' -Directory | ForEach-Object {
 }
 ```
 
+> 用 npx skills `-g` 安装前，先删除对应 Junction，避免同名冲突。
+
 ### 单项目使用
 
-把需要的 skill 目录复制（或 Junction）到项目的 `.agents/skills/` 下。
+把需要的 skill 目录复制（或 Junction）到项目的 `.agents/skills/` 下，或用上面的 npx skills 项目级安装。
 
 ## 新增 skill
 
